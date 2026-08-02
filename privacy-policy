@@ -1,0 +1,29 @@
+Privacy Policy — LampGuard
+Last updated: August 2026
+This Privacy Policy explains how LampGuard ("the Bot", "we") collects, uses, and stores information when you use it on Discord.
+1. Information We Collect
+To provide moderation, security, and utility features, LampGuard may store:
+Discord IDs — server (guild), channel, user, and role IDs
+Server configuration — settings you configure (prefix, log channels, auto-mod rules, welcome/goodbye messages, ticket settings, etc.)
+Moderation records — warnings, bans, mutes, and related case data issued through the Bot
+Command usage data — required to process commands (e.g. who ran a command, in which server)
+Message content — only where strictly required for a specific feature (e.g. automod filtering, counting channels, snipe/edit-tracking). We do not log or store general message content beyond what a feature explicitly requires.
+We do not collect passwords, payment details, or Discord account credentials — LampGuard never has access to these.
+2. How We Use Information
+Collected data is used only to:
+Operate moderation, security, and utility features you enable
+Enforce server-specific configurations set by server admins
+Improve bot stability and troubleshoot issues
+Provide vote-based rewards (e.g. No-Prefix access after voting on Top.gg)
+3. Data Storage
+Data is stored in a local database used by the Bot. Data is retained only as long as needed for the Bot's features (e.g. moderation history, active No-Prefix rewards) or until a server admin removes it (e.g. via reset/clear commands) or removes the Bot from their server.
+4. Data Sharing
+We do not sell, trade, or share your data with third parties. Data is only accessible to the Bot's operator(s) for maintenance and support purposes.
+5. Third-Party Services
+LampGuard may interact with third-party services (such as Top.gg for vote verification) solely to provide related features. These services have their own privacy policies.
+6. Your Rights
+You may request removal of your data by contacting the Bot's support server. Server admins can remove server-specific data by removing the Bot or using in-built reset commands where available.
+7. Changes to This Policy
+This Privacy Policy may be updated from time to time. Continued use of the Bot after changes constitutes acceptance of the updated policy.
+8. Contact
+For questions about this Privacy Policy, join our support server: https://discord.gg/T6UEGVAHgJ
